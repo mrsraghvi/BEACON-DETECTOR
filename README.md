@@ -1,13 +1,3 @@
-Here is a **clean, professional `README.md`** you can directly use for your project.
-This is written like a **SOC / security lab README**, clear and structured.
-
-You can create it using:
-
-```bash
-nano README.md
-```
-
-Then paste the following.
 
 ---
 
@@ -176,12 +166,3 @@ Do not use this code for unauthorized or malicious activities.
 Developed as a **Beacon Detection & Analysis Lab** for learning C-based network security and SOC detection logic.
 
 ---
-
-If you want, I can also:
-
-* Add **architecture diagrams**
-* Create a **SOC-style detection report**
-* Add **attack vs defense comparison**
-* Improve README for **GitHub publication**
-
-Just tell me 👍
